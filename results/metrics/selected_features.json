@@ -1,0 +1,24 @@
+{
+    "selection_criterion": "best validation macro_f1",
+    "num_features": 10,
+    "validation_metrics": {
+        "accuracy": 0.7943201376936316,
+        "balanced_accuracy": 0.7139195609386931,
+        "f1_macro": 0.7365967021478161,
+        "f1_weighted": 0.7884709874497341
+    },
+    "features": [
+        "ppg_dominant_frequency",
+        "ppg_ibi_std",
+        "acc_magnitude_std",
+        "acc_motion_index",
+        "acc_magnitude_var",
+        "ppg_ibi_mean",
+        "ppg_estimated_hr",
+        "ppg_spectral_entropy",
+        "ppg_peak_rate",
+        "acc_jerk_rms"
+    ],
+    "redundant_pairs_found": 42,
+    "redundancy_threshold": 0.9
+}

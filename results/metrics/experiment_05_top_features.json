@@ -1,0 +1,86 @@
+{
+  "experiment": "05_feature_explainability",
+  "model_path": "/Users/apple/Project/teza/results/models/random_forest.pkl",
+  "n_features": 56,
+  "top_10_features": [
+    {
+      "rank": 1,
+      "feature": "ppg_dominant_frequency",
+      "importance": 0.12950419080233458,
+      "group": "ppg"
+    },
+    {
+      "rank": 2,
+      "feature": "ppg_ibi_std",
+      "importance": 0.053493715268720564,
+      "group": "ppg"
+    },
+    {
+      "rank": 3,
+      "feature": "acc_magnitude_std",
+      "importance": 0.046006236873507,
+      "group": "acc"
+    },
+    {
+      "rank": 4,
+      "feature": "acc_motion_index",
+      "importance": 0.04284758685629396,
+      "group": "acc"
+    },
+    {
+      "rank": 5,
+      "feature": "acc_magnitude_var",
+      "importance": 0.03802948665127972,
+      "group": "acc"
+    },
+    {
+      "rank": 6,
+      "feature": "ppg_ibi_mean",
+      "importance": 0.03512697052530888,
+      "group": "ppg"
+    },
+    {
+      "rank": 7,
+      "feature": "ppg_estimated_hr",
+      "importance": 0.029833920986019866,
+      "group": "ppg"
+    },
+    {
+      "rank": 8,
+      "feature": "ppg_spectral_entropy",
+      "importance": 0.027627060114320912,
+      "group": "ppg"
+    },
+    {
+      "rank": 9,
+      "feature": "ppg_peak_rate",
+      "importance": 0.02343598990197161,
+      "group": "ppg"
+    },
+    {
+      "rank": 10,
+      "feature": "acc_jerk_rms",
+      "importance": 0.022654728329267678,
+      "group": "acc"
+    }
+  ],
+  "group_summary": [
+    {
+      "group": "acc",
+      "total": 0.5379278116543785,
+      "mean": 0.014155995043536276,
+      "count": 38
+    },
+    {
+      "group": "ppg",
+      "total": 0.4620721883456216,
+      "mean": 0.02567067713031231,
+      "count": 18
+    }
+  ],
+  "shap": {
+    "shap_available": false,
+    "note": "SHAP not installed. Run 'pip install shap' to enable SHAP analysis."
+  },
+  "runtime_seconds": 0.57
+}

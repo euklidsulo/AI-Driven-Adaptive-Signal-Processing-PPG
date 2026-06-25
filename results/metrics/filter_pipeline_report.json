@@ -1,0 +1,118 @@
+{
+    "subject": "S3",
+    "model_path": "/Users/apple/Project/teza/results/models/random_forest.pkl",
+    "num_features": 56,
+    "files_changed": [
+        "src/filters/butterworth.py",
+        "src/filters/moving_average.py",
+        "src/filters/median_filter.py",
+        "src/filters/adaptive_lms.py",
+        "src/filters/filter_pipeline.py",
+        "src/filters/__init__.py",
+        "src/ml/decision_engine.py",
+        "src/ml/inference.py"
+    ],
+    "filters_implemented": {
+        "no_filter": "Pass-through, signal returned unchanged.",
+        "butterworth_bandpass": "Zero-phase Butterworth BP (0.5\u20138 Hz, order 4).",
+        "adaptive_lms": "NLMS adaptive filter using ACC magnitude as noise reference.",
+        "discard_window": "Window rejected, no filtered signal."
+    },
+    "decision_mapping": {
+        "Good": "no_filter",
+        "Moderate Noise": "butterworth_bandpass",
+        "High Noise": "adaptive_lms",
+        "Unusable": "discard_window"
+    },
+    "test_status": {
+        "all_lengths_preserved": true,
+        "classes_tested": [
+            "Good",
+            "High Noise",
+            "Moderate Noise",
+            "Unusable"
+        ],
+        "windows_tested": 4
+    },
+    "known_limitations": [
+        "LMS convergence uses a fixed mu=0.005 \u2014 not tuned per-subject.",
+        "ACC is upsampled from 32 Hz to 64 Hz by linear interpolation.",
+        "No post-filter SNR measurement is computed yet.",
+        "Butterworth highcut=8 Hz may attenuate high-HR signals (>480 BPM unlikely).",
+        "Window-to-window filter state is not preserved (each window is independent)."
+    ],
+    "per_window_results": [
+        {
+            "subject_id": "S3",
+            "window_id": 0,
+            "predicted_class": "Good",
+            "probabilities": {
+                "Good": 0.99,
+                "Moderate Noise": 0.01,
+                "High Noise": 0.0,
+                "Unusable": 0.0
+            },
+            "action": "accept",
+            "filter_name": "no_filter",
+            "accepted": true,
+            "reason": "Signal quality is good. No filtering required.",
+            "input_length": 512,
+            "output_length": 512,
+            "length_preserved": true
+        },
+        {
+            "subject_id": "S3",
+            "window_id": 3,
+            "predicted_class": "Moderate Noise",
+            "probabilities": {
+                "Good": 0.2667,
+                "Moderate Noise": 0.5967,
+                "High Noise": 0.09,
+                "Unusable": 0.0467
+            },
+            "action": "accept",
+            "filter_name": "butterworth_bandpass",
+            "accepted": true,
+            "reason": "Moderate noise detected. Applying bandpass filter.",
+            "input_length": 512,
+            "output_length": 512,
+            "length_preserved": true
+        },
+        {
+            "subject_id": "S3",
+            "window_id": 11,
+            "predicted_class": "High Noise",
+            "probabilities": {
+                "Good": 0.0,
+                "Moderate Noise": 0.0167,
+                "High Noise": 0.93,
+                "Unusable": 0.0533
+            },
+            "action": "accept_with_warning",
+            "filter_name": "adaptive_lms",
+            "accepted": true,
+            "reason": "High noise detected. Applying adaptive LMS filter; results may be degraded.",
+            "input_length": 512,
+            "output_length": 512,
+            "length_preserved": true
+        },
+        {
+            "subject_id": "S3",
+            "window_id": 20,
+            "predicted_class": "Unusable",
+            "probabilities": {
+                "Good": 0.0467,
+                "Moderate Noise": 0.2967,
+                "High Noise": 0.0833,
+                "Unusable": 0.5733
+            },
+            "action": "reject",
+            "filter_name": "discard_window",
+            "accepted": false,
+            "reason": "Signal quality is too poor to process. Window discarded.",
+            "input_length": 512,
+            "output_length": null,
+            "length_preserved": null
+        }
+    ]
+}

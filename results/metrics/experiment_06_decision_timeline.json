@@ -1,0 +1,24 @@
+{
+  "experiment": "06_decision_timeline",
+  "subject": "S3",
+  "n_windows": 544,
+  "time_range_seconds": [
+    0.0,
+    2180.0
+  ],
+  "acceptance_rate": 0.9724,
+  "class_distribution": {
+    "Moderate Noise": 353,
+    "Good": 111,
+    "High Noise": 65,
+    "Unusable": 15
+  },
+  "filter_distribution": {
+    "butterworth_bandpass": 353,
+    "no_filter": 111,
+    "adaptive_lms": 65,
+    "discard_window": 15
+  },
+  "mean_confidence": 0.7298,
+  "runtime_seconds": 52.55
+}

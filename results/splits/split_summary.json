@@ -1,0 +1,69 @@
+{
+    "total_windows": 8065,
+    "train": {
+        "subjects": [
+            "S1",
+            "S10",
+            "S11",
+            "S12",
+            "S13",
+            "S14",
+            "S15",
+            "S2",
+            "S4",
+            "S9"
+        ],
+        "windows": 5530,
+        "class_distribution": {
+            "Moderate Noise": 2624,
+            "High Noise": 1427,
+            "Good": 1114,
+            "Unusable": 365
+        },
+        "class_percent": {
+            "Moderate Noise": 47.45,
+            "High Noise": 25.8,
+            "Good": 20.14,
+            "Unusable": 6.6
+        }
+    },
+    "validation": {
+        "subjects": [
+            "S5",
+            "S7"
+        ],
+        "windows": 1162,
+        "class_distribution": {
+            "Moderate Noise": 535,
+            "Good": 292,
+            "High Noise": 232,
+            "Unusable": 103
+        },
+        "class_percent": {
+            "Moderate Noise": 46.04,
+            "Good": 25.13,
+            "High Noise": 19.97,
+            "Unusable": 8.86
+        }
+    },
+    "test": {
+        "subjects": [
+            "S3",
+            "S6",
+            "S8"
+        ],
+        "windows": 1373,
+        "class_distribution": {
+            "Moderate Noise": 677,
+            "Good": 336,
+            "High Noise": 278,
+            "Unusable": 82
+        },
+        "class_percent": {
+            "Moderate Noise": 49.31,
+            "Good": 24.47,
+            "High Noise": 20.25,
+            "Unusable": 5.97
+        }
+    }
+}

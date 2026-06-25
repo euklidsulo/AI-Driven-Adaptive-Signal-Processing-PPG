@@ -1,0 +1,5 @@
+subject_id,window_id,start_time,end_time,predicted_class,selected_filter,accepted,confidence,probabilities,filter_applied,length_preserved,action,reason
+S3,0,0.0,8.0,Good,no_filter,True,0.99,"{'Good': 0.99, 'Moderate Noise': 0.01, 'High Noise': 0.0, 'Unusable': 0.0}",no_filter,True,accept,Signal quality is good. No filtering required.
+S3,3,12.0,20.0,Moderate Noise,butterworth_bandpass,True,0.5967,"{'Good': 0.2667, 'Moderate Noise': 0.5967, 'High Noise': 0.09, 'Unusable': 0.0467}",butterworth_bandpass,True,accept,Moderate noise detected. Applying bandpass filter.
+S3,11,44.0,52.0,High Noise,adaptive_lms,True,0.93,"{'Good': 0.0, 'Moderate Noise': 0.0167, 'High Noise': 0.93, 'Unusable': 0.0533}",adaptive_lms,True,accept_with_warning,High noise detected. Applying adaptive LMS filter; results may be degraded.
+S3,20,80.0,88.0,Unusable,discard_window,False,0.5733,"{'Good': 0.0467, 'Moderate Noise': 0.2967, 'High Noise': 0.0833, 'Unusable': 0.5733}",discard_window,,reject,Signal quality is too poor to process. Window discarded.

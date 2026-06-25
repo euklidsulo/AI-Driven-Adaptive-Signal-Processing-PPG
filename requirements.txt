@@ -1,0 +1,42 @@
+# =============================================================
+# TEZA MSc — Fizikë Inxhinierike
+# Kërkesat e Python (requirements.txt)
+# Instalo: pip install -r requirements.txt
+# =============================================================
+
+# Llogaritje shkencore bazë
+numpy>=1.26.0
+scipy>=1.12.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# UKF dhe filtrim Bayesian
+filterpy>=1.4.5
+
+# Procesim sinjali + wavelets
+PyWavelets>=1.6.0
+
+# Machine learning (ROC, metrika)
+scikit-learn>=1.4.0
+
+# Analiza statistikore
+statsmodels>=0.14.0
+pingouin>=0.5.4          # Cohen's d, t-tests të avancuara
+
+# Lexim/shkrim i formateve
+pyserial>=3.5             # nëse ke hardware MAX30102
+h5py>=3.10.0              # lexim .h5 (RespiBAN nga DALIA)
+
+# Notebook (opsionale por rekomandohet)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# =============================================================
+# INSTALIM SHPEJTË (terminal):
+# cd /rruga/ku/ke/teza/
+# python -m venv teza_env
+# source teza_env/bin/activate    (Mac/Linux)
+# teza_env\Scripts\activate       (Windows)
+# pip install -r requirements.txt
+# =============================================================

@@ -1,0 +1,26 @@
+{
+  "experiment": "04_roc_pr_curves",
+  "test_subjects": [
+    "S3",
+    "S6",
+    "S8"
+  ],
+  "n_test_windows": 1373,
+  "approach": "One-vs-Rest",
+  "min_samples_threshold": 5,
+  "roc_auc_per_class": {
+    "Good": 0.9667,
+    "Moderate Noise": 0.907,
+    "High Noise": 0.9548,
+    "Unusable": 0.9227
+  },
+  "average_precision_per_class": {
+    "Good": 0.8878,
+    "Moderate Noise": 0.9051,
+    "High Noise": 0.8712,
+    "Unusable": 0.4883
+  },
+  "macro_auc_ovr": 0.9378,
+  "skipped_classes": [],
+  "runtime_seconds": 0.51
+}

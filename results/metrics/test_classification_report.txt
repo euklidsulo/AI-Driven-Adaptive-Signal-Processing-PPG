@@ -1,0 +1,10 @@
+                precision    recall  f1-score   support
+
+          Good       0.86      0.49      0.62       336
+Moderate Noise       0.65      0.95      0.77       677
+    High Noise       0.93      0.54      0.69       278
+      Unusable       0.60      0.18      0.28        82
+
+      accuracy                           0.71      1373
+     macro avg       0.76      0.54      0.59      1373
+  weighted avg       0.75      0.71      0.69      1373

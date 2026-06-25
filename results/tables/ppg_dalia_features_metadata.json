@@ -1,0 +1,55 @@
+{
+    "dataset": "PPG-DaLiA",
+    "subjects": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15"
+    ],
+    "num_subjects": 15,
+    "total_windows": 8065,
+    "window_length_seconds": 8.0,
+    "overlap": 0.5,
+    "num_columns": 78,
+    "class_map": {
+        "Good": 0,
+        "Moderate Noise": 1,
+        "High Noise": 2,
+        "Unusable": 3
+    },
+    "output_file": "/Users/apple/Project/teza/results/tables/ppg_dalia_features.csv",
+    "class_distribution": {
+        "Moderate Noise": 3836,
+        "High Noise": 1937,
+        "Good": 1742,
+        "Unusable": 550
+    },
+    "subject_distribution": {
+        "S1": 574,
+        "S10": 664,
+        "S11": 564,
+        "S12": 493,
+        "S13": 569,
+        "S14": 558,
+        "S15": 494,
+        "S2": 511,
+        "S3": 544,
+        "S4": 570,
+        "S5": 580,
+        "S6": 326,
+        "S7": 582,
+        "S8": 503,
+        "S9": 533
+    }
+}

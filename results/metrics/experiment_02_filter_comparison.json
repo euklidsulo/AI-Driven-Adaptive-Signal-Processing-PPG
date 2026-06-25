@@ -1,0 +1,99 @@
+{
+  "experiment": "02_filter_comparison",
+  "test_subjects": [
+    "S3",
+    "S6",
+    "S8"
+  ],
+  "total_windows": 1373,
+  "filter_names": [
+    "no_filter",
+    "butterworth_bandpass",
+    "moving_average",
+    "median_filter",
+    "adaptive_lms",
+    "ai_selected_filter"
+  ],
+  "note_hr_reference": "mean_hr_reference is present in test CSV for reference only. It is NOT used for any decision logic in this experiment.",
+  "summary": [
+    {
+      "filter_name": "no_filter",
+      "total_windows": 1373,
+      "accepted_windows": 1373,
+      "rejected_windows": 0,
+      "acceptance_rate": 1.0,
+      "mean_raw_snr": 6.8316,
+      "mean_filtered_snr": 6.8316,
+      "mean_snr_delta": 0.0,
+      "mean_raw_peak_count": 11.66,
+      "mean_filtered_peak_count": 11.66,
+      "mean_processing_time_ms": 88.19
+    },
+    {
+      "filter_name": "butterworth_bandpass",
+      "total_windows": 1373,
+      "accepted_windows": 1373,
+      "rejected_windows": 0,
+      "acceptance_rate": 1.0,
+      "mean_raw_snr": 6.8316,
+      "mean_filtered_snr": 8.6607,
+      "mean_snr_delta": 1.8291,
+      "mean_raw_peak_count": 11.66,
+      "mean_filtered_peak_count": 11.75,
+      "mean_processing_time_ms": 90.33
+    },
+    {
+      "filter_name": "moving_average",
+      "total_windows": 1373,
+      "accepted_windows": 1373,
+      "rejected_windows": 0,
+      "acceptance_rate": 1.0,
+      "mean_raw_snr": 6.8316,
+      "mean_filtered_snr": 7.1741,
+      "mean_snr_delta": 0.3425,
+      "mean_raw_peak_count": 11.66,
+      "mean_filtered_peak_count": 11.7,
+      "mean_processing_time_ms": 88.21
+    },
+    {
+      "filter_name": "median_filter",
+      "total_windows": 1373,
+      "accepted_windows": 1373,
+      "rejected_windows": 0,
+      "acceptance_rate": 1.0,
+      "mean_raw_snr": 6.8316,
+      "mean_filtered_snr": 6.8808,
+      "mean_snr_delta": 0.0492,
+      "mean_raw_peak_count": 11.66,
+      "mean_filtered_peak_count": 11.34,
+      "mean_processing_time_ms": 88.26
+    },
+    {
+      "filter_name": "adaptive_lms",
+      "total_windows": 1373,
+      "accepted_windows": 1373,
+      "rejected_windows": 0,
+      "acceptance_rate": 1.0,
+      "mean_raw_snr": 6.8316,
+      "mean_filtered_snr": 6.0447,
+      "mean_snr_delta": -0.7869,
+      "mean_raw_peak_count": 11.66,
+      "mean_filtered_peak_count": 12.5,
+      "mean_processing_time_ms": 91.03
+    },
+    {
+      "filter_name": "ai_selected_filter",
+      "total_windows": 1373,
+      "accepted_windows": 1348,
+      "rejected_windows": 25,
+      "acceptance_rate": 0.9818,
+      "mean_raw_snr": 6.8316,
+      "mean_filtered_snr": 8.3908,
+      "mean_snr_delta": 1.4348,
+      "mean_raw_peak_count": 11.66,
+      "mean_filtered_peak_count": 11.73,
+      "mean_processing_time_ms": 89.72
+    }
+  ],
+  "runtime_seconds": 146.26
+}

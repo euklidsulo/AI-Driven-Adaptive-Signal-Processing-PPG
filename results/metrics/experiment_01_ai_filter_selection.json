@@ -1,0 +1,94 @@
+{
+  "experiment": "01_ai_filter_selection",
+  "subject": "S3",
+  "classes_found": [
+    "Good",
+    "Moderate Noise",
+    "High Noise",
+    "Unusable"
+  ],
+  "classes_missing": [],
+  "windows": [
+    {
+      "subject_id": "S3",
+      "window_id": 0,
+      "start_time": 0.0,
+      "end_time": 8.0,
+      "predicted_class": "Good",
+      "selected_filter": "no_filter",
+      "accepted": true,
+      "confidence": 0.99,
+      "probabilities": {
+        "Good": 0.99,
+        "Moderate Noise": 0.01,
+        "High Noise": 0.0,
+        "Unusable": 0.0
+      },
+      "filter_applied": "no_filter",
+      "length_preserved": true,
+      "action": "accept",
+      "reason": "Signal quality is good. No filtering required."
+    },
+    {
+      "subject_id": "S3",
+      "window_id": 3,
+      "start_time": 12.0,
+      "end_time": 20.0,
+      "predicted_class": "Moderate Noise",
+      "selected_filter": "butterworth_bandpass",
+      "accepted": true,
+      "confidence": 0.5967,
+      "probabilities": {
+        "Good": 0.2667,
+        "Moderate Noise": 0.5967,
+        "High Noise": 0.09,
+        "Unusable": 0.0467
+      },
+      "filter_applied": "butterworth_bandpass",
+      "length_preserved": true,
+      "action": "accept",
+      "reason": "Moderate noise detected. Applying bandpass filter."
+    },
+    {
+      "subject_id": "S3",
+      "window_id": 11,
+      "start_time": 44.0,
+      "end_time": 52.0,
+      "predicted_class": "High Noise",
+      "selected_filter": "adaptive_lms",
+      "accepted": true,
+      "confidence": 0.93,
+      "probabilities": {
+        "Good": 0.0,
+        "Moderate Noise": 0.0167,
+        "High Noise": 0.93,
+        "Unusable": 0.0533
+      },
+      "filter_applied": "adaptive_lms",
+      "length_preserved": true,
+      "action": "accept_with_warning",
+      "reason": "High noise detected. Applying adaptive LMS filter; results may be degraded."
+    },
+    {
+      "subject_id": "S3",
+      "window_id": 20,
+      "start_time": 80.0,
+      "end_time": 88.0,
+      "predicted_class": "Unusable",
+      "selected_filter": "discard_window",
+      "accepted": false,
+      "confidence": 0.5733,
+      "probabilities": {
+        "Good": 0.0467,
+        "Moderate Noise": 0.2967,
+        "High Noise": 0.0833,
+        "Unusable": 0.5733
+      },
+      "filter_applied": "discard_window",
+      "length_preserved": null,
+      "action": "reject",
+      "reason": "Signal quality is too poor to process. Window discarded."
+    }
+  ],
+  "runtime_seconds": 6.83
+}

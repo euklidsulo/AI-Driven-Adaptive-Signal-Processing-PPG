@@ -1,0 +1,101 @@
+{
+  "run_timestamp": "2026-06-25T22:27:11",
+  "n_experiments": 7,
+  "n_success": 7,
+  "n_failed": 0,
+  "total_runtime_seconds": 216.27,
+  "missing_required_outputs": [
+    "results/metrics/all_experiments_summary.json"
+  ],
+  "experiments": [
+    {
+      "experiment_name": "experiment_01_ai_filter_selection",
+      "description": "AI Filter Selection Demo (Subject S3)",
+      "status": "success",
+      "runtime_seconds": 7.51,
+      "output_files": [
+        "/Users/apple/Project/teza/results/metrics/experiment_01_ai_filter_selection.csv",
+        "/Users/apple/Project/teza/results/metrics/experiment_01_ai_filter_selection.json",
+        "/Users/apple/Project/teza/results/figures/experiment_01_ai_filter_selection.png"
+      ],
+      "error_message": null
+    },
+    {
+      "experiment_name": "experiment_02_filter_comparison",
+      "description": "Fixed Filters vs AI Adaptive Filter (S3, S6, S8)",
+      "status": "success",
+      "runtime_seconds": 146.82,
+      "output_files": [
+        "/Users/apple/Project/teza/results/metrics/experiment_02_filter_comparison.csv",
+        "/Users/apple/Project/teza/results/metrics/experiment_02_filter_comparison_summary.csv",
+        "/Users/apple/Project/teza/results/metrics/experiment_02_filter_comparison.json",
+        "/Users/apple/Project/teza/results/figures/experiment_02_sqi_improvement.png",
+        "/Users/apple/Project/teza/results/figures/experiment_02_snr_improvement.png"
+      ],
+      "error_message": null
+    },
+    {
+      "experiment_name": "experiment_03_model_classification_report",
+      "description": "Confusion Matrix and Classification Report",
+      "status": "success",
+      "runtime_seconds": 0.68,
+      "output_files": [
+        "/Users/apple/Project/teza/results/metrics/experiment_03_classification_report.txt",
+        "/Users/apple/Project/teza/results/metrics/experiment_03_classification_metrics.json",
+        "/Users/apple/Project/teza/results/figures/experiment_03_confusion_matrix.png",
+        "/Users/apple/Project/teza/results/figures/experiment_03_normalized_confusion_matrix.png"
+      ],
+      "error_message": null
+    },
+    {
+      "experiment_name": "experiment_04_roc_pr_curves",
+      "description": "ROC and Precision-Recall Curves",
+      "status": "success",
+      "runtime_seconds": 0.51,
+      "output_files": [
+        "/Users/apple/Project/teza/results/metrics/experiment_04_auc_scores.json",
+        "/Users/apple/Project/teza/results/figures/experiment_04_roc_curves.png",
+        "/Users/apple/Project/teza/results/figures/experiment_04_precision_recall_curves.png"
+      ],
+      "error_message": null
+    },
+    {
+      "experiment_name": "experiment_05_feature_explainability",
+      "description": "Feature Importance and Explainability",
+      "status": "success",
+      "runtime_seconds": 0.57,
+      "output_files": [
+        "/Users/apple/Project/teza/results/metrics/experiment_05_feature_importance.csv",
+        "/Users/apple/Project/teza/results/metrics/experiment_05_top_features.json",
+        "/Users/apple/Project/teza/results/figures/experiment_05_top20_feature_importance.png",
+        "/Users/apple/Project/teza/results/figures/experiment_05_feature_importance_by_group.png"
+      ],
+      "error_message": null
+    },
+    {
+      "experiment_name": "experiment_06_decision_timeline",
+      "description": "Decision Timeline for Subject S3",
+      "status": "success",
+      "runtime_seconds": 55.07,
+      "output_files": [
+        "/Users/apple/Project/teza/results/metrics/experiment_06_decision_timeline.csv",
+        "/Users/apple/Project/teza/results/metrics/experiment_06_decision_timeline.json",
+        "/Users/apple/Project/teza/results/figures/experiment_06_quality_timeline.png",
+        "/Users/apple/Project/teza/results/figures/experiment_06_filter_timeline.png",
+        "/Users/apple/Project/teza/results/figures/experiment_06_accept_reject_timeline.png"
+      ],
+      "error_message": null
+    },
+    {
+      "experiment_name": "experiment_07_digital_twin_snapshot",
+      "description": "Digital Twin Dashboard Snapshot",
+      "status": "success",
+      "runtime_seconds": 4.93,
+      "output_files": [
+        "/Users/apple/Project/teza/results/metrics/experiment_07_digital_twin_snapshot.json",
+        "/Users/apple/Project/teza/results/figures/experiment_07_digital_twin_snapshot.png"
+      ],
+      "error_message": null
+    }
+  ]
+}

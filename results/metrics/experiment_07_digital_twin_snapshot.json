@@ -1,0 +1,28 @@
+{
+  "experiment": "07_digital_twin_snapshot",
+  "subject": "S3",
+  "window_id": 3,
+  "start_time": 12.0,
+  "end_time": 20.0,
+  "predicted_class": "Moderate Noise",
+  "probabilities": {
+    "Good": 0.2667,
+    "Moderate Noise": 0.5967,
+    "High Noise": 0.09,
+    "Unusable": 0.0467
+  },
+  "decision": {
+    "action": "accept",
+    "filter": "butterworth_bandpass",
+    "accept_window": true,
+    "reason": "Moderate noise detected. Applying bandpass filter.",
+    "quality_class": "Moderate Noise"
+  },
+  "accepted": true,
+  "selected_filter": "butterworth_bandpass",
+  "raw_snr_db": 10.8192,
+  "filtered_snr_db": 12.7441,
+  "snr_delta_db": 1.925,
+  "estimated_hr_bpm": 82.5,
+  "runtime_seconds": 4.5
+}

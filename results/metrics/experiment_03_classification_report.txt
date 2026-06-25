@@ -1,0 +1,252 @@
+Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=Experiment 03 — Classification Report
+Model: Random Forest (results/models/random_forest.pkl)
+Test subjects: S3, S6, S8
+Test windows: 1373
+=
+
+                precision    recall  f1-score   support
+
+          Good     0.8586    0.4881    0.6224       336
+Moderate Noise     0.6492    0.9542    0.7727       677
+    High Noise     0.9321    0.5432    0.6864       278
+      Unusable     0.6000    0.1829    0.2804        82
+
+      accuracy                         0.7109      1373
+     macro avg     0.7600    0.5421    0.5905      1373
+  weighted avg     0.7548    0.7109    0.6890      1373

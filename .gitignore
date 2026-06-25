@@ -1,0 +1,26 @@
+# Dataset
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models (nëse janë të mëdhenj)
+*.pkl
+*.joblib
+
+# Logs
+*.log

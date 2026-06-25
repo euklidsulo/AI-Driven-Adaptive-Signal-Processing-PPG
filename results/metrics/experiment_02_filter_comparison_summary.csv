@@ -1,0 +1,7 @@
+filter_name,total_windows,accepted_windows,rejected_windows,acceptance_rate,mean_raw_snr,mean_filtered_snr,mean_snr_delta,mean_raw_peak_count,mean_filtered_peak_count,mean_processing_time_ms
+no_filter,1373,1373,0,1.0,6.8316,6.8316,0.0,11.66,11.66,88.19
+butterworth_bandpass,1373,1373,0,1.0,6.8316,8.6607,1.8291,11.66,11.75,90.33
+moving_average,1373,1373,0,1.0,6.8316,7.1741,0.3425,11.66,11.7,88.21
+median_filter,1373,1373,0,1.0,6.8316,6.8808,0.0492,11.66,11.34,88.26
+adaptive_lms,1373,1373,0,1.0,6.8316,6.0447,-0.7869,11.66,12.5,91.03
+ai_selected_filter,1373,1348,25,0.9818,6.8316,8.3908,1.4348,11.66,11.73,89.72
